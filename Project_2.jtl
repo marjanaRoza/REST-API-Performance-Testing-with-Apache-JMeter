@@ -1,0 +1,201 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796390808672,2156,GetBookingIds,200,OK,Thread Group 1-5,text,true,,39679,140,10,10,https://restful-booker.herokuapp.com/booking,1755,0,1511
+1796390808446,2382,GetBookingIds,200,OK,Thread Group 1-1,text,true,,39679,140,10,10,https://restful-booker.herokuapp.com/booking,1981,0,1737
+1796390808976,1852,GetBookingIds,200,OK,Thread Group 1-8,text,true,,39679,140,10,10,https://restful-booker.herokuapp.com/booking,1451,0,1205
+1796390808773,2055,GetBookingIds,200,OK,Thread Group 1-6,text,true,,39679,140,10,10,https://restful-booker.herokuapp.com/booking,1654,0,1407
+1796390808872,1960,GetBookingIds,200,OK,Thread Group 1-7,text,true,,39679,140,10,10,https://restful-booker.herokuapp.com/booking,1555,0,1309
+1796390809073,1761,GetBookingIds,200,OK,Thread Group 1-9,text,true,,39679,140,10,10,https://restful-booker.herokuapp.com/booking,1360,0,1108
+1796390810832,497,CreateBooking ,200,OK,Thread Group 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",949,468,10,10,https://restful-booker.herokuapp.com/booking,497,0,0
+1796390810834,495,CreateBooking ,200,OK,Thread Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",949,468,10,10,https://restful-booker.herokuapp.com/booking,495,0,0
+1796390810832,498,CreateBooking ,200,OK,Thread Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",949,468,10,10,https://restful-booker.herokuapp.com/booking,498,0,0
+1796390810833,497,CreateBooking ,200,OK,Thread Group 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",949,468,10,10,https://restful-booker.herokuapp.com/booking,497,0,0
+1796390810833,497,CreateBooking ,200,OK,Thread Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",949,468,10,10,https://restful-booker.herokuapp.com/booking,497,0,0
+1796390810833,497,CreateBooking ,200,OK,Thread Group 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",949,468,10,10,https://restful-booker.herokuapp.com/booking,496,0,0
+1796390811379,230,GetSpecificBooking,200,OK,Thread Group 1-5,text,true,,920,171,10,10,https://restful-booker.herokuapp.com/booking/3059,230,0,0
+1796390811379,230,GetSpecificBooking,200,OK,Thread Group 1-8,text,true,,920,171,10,10,https://restful-booker.herokuapp.com/booking/3055,230,0,0
+1796390811378,231,GetSpecificBooking,200,OK,Thread Group 1-6,text,true,,920,171,10,10,https://restful-booker.herokuapp.com/booking/3060,231,0,0
+1796390811378,235,GetSpecificBooking,200,OK,Thread Group 1-9,text,true,,920,171,10,10,https://restful-booker.herokuapp.com/booking/3058,235,0,0
+1796390811379,235,GetSpecificBooking,200,OK,Thread Group 1-7,text,true,,920,171,10,10,https://restful-booker.herokuapp.com/booking/3056,234,0,0
+1796390811380,235,GetSpecificBooking,200,OK,Thread Group 1-1,text,true,,920,171,10,10,https://restful-booker.herokuapp.com/booking/3057,235,0,0
+1796390811611,249,CreateToken,200,OK,Thread Group 1-8,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",778,253,10,10,https://restful-booker.herokuapp.com/auth,249,0,0
+1796390811611,249,CreateToken,200,OK,Thread Group 1-6,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",778,253,10,10,https://restful-booker.herokuapp.com/auth,249,0,0
+1796390811610,250,CreateToken,200,OK,Thread Group 1-5,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",778,253,10,10,https://restful-booker.herokuapp.com/auth,250,0,0
+1796390811614,246,CreateToken,200,OK,Thread Group 1-9,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",778,253,10,10,https://restful-booker.herokuapp.com/auth,246,0,0
+1796390811616,244,CreateToken,200,OK,Thread Group 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",778,253,10,10,https://restful-booker.herokuapp.com/auth,244,0,0
+1796390811615,245,CreateToken,200,OK,Thread Group 1-7,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",778,253,10,10,https://restful-booker.herokuapp.com/auth,245,0,0
+1796390811862,745,UpdateBooking,200,OK,Thread Group 1-9,text,true,,922,527,10,10,https://restful-booker.herokuapp.com/booking/3058,745,0,0
+1796390811862,746,UpdateBooking,200,OK,Thread Group 1-6,text,true,,922,527,10,10,https://restful-booker.herokuapp.com/booking/3060,746,0,0
+1796390811863,745,UpdateBooking,200,OK,Thread Group 1-1,text,true,,922,527,10,10,https://restful-booker.herokuapp.com/booking/3057,745,0,0
+1796390811862,746,UpdateBooking,200,OK,Thread Group 1-8,text,true,,922,527,10,10,https://restful-booker.herokuapp.com/booking/3055,746,0,0
+1796390811862,746,UpdateBooking,200,OK,Thread Group 1-7,text,true,,922,527,10,10,https://restful-booker.herokuapp.com/booking/3056,746,0,0
+1796390811862,747,UpdateBooking,200,OK,Thread Group 1-5,text,true,,922,527,10,10,https://restful-booker.herokuapp.com/booking/3059,747,0,0
+1796390812610,608,GetSpecificBooking,200,OK,Thread Group 1-8,text,true,,926,171,10,10,https://restful-booker.herokuapp.com/booking/3055,608,0,0
+1796390812609,609,GetSpecificBooking,200,OK,Thread Group 1-6,text,true,,926,171,10,10,https://restful-booker.herokuapp.com/booking/3060,609,0,0
+1796390812610,609,GetSpecificBooking,200,OK,Thread Group 1-1,text,true,,926,171,10,10,https://restful-booker.herokuapp.com/booking/3057,609,0,0
+1796390812610,609,GetSpecificBooking,200,OK,Thread Group 1-7,text,true,,926,171,10,10,https://restful-booker.herokuapp.com/booking/3056,609,0,0
+1796390812610,611,GetSpecificBooking,200,OK,Thread Group 1-5,text,true,,926,171,10,10,https://restful-booker.herokuapp.com/booking/3059,611,0,0
+1796390812609,615,GetSpecificBooking,200,OK,Thread Group 1-9,text,true,,926,171,10,10,https://restful-booker.herokuapp.com/booking/3058,614,0,0
+1796390813220,375,PartialUpdateBooking ,200,OK,Thread Group 1-8,text,true,,926,336,10,10,https://restful-booker.herokuapp.com/booking/3055,375,0,0
+1796390813220,375,PartialUpdateBooking ,200,OK,Thread Group 1-7,text,true,,926,336,10,10,https://restful-booker.herokuapp.com/booking/3056,375,0,0
+1796390813220,375,PartialUpdateBooking ,200,OK,Thread Group 1-6,text,true,,926,336,10,10,https://restful-booker.herokuapp.com/booking/3060,375,0,0
+1796390813224,371,PartialUpdateBooking ,200,OK,Thread Group 1-9,text,true,,926,336,10,10,https://restful-booker.herokuapp.com/booking/3058,371,0,0
+1796390813220,376,PartialUpdateBooking ,200,OK,Thread Group 1-1,text,true,,926,336,10,10,https://restful-booker.herokuapp.com/booking/3057,376,0,0
+1796390813222,374,PartialUpdateBooking ,200,OK,Thread Group 1-5,text,true,,926,336,10,10,https://restful-booker.herokuapp.com/booking/3059,374,0,0
+1796390808446,5156,GetBookingIds,200,OK,Thread Group 1-2,text,true,,39679,140,10,10,https://restful-booker.herokuapp.com/booking,1987,0,1739
+1796390809172,4431,GetBookingIds,200,OK,Thread Group 1-10,text,true,,39679,140,10,10,https://restful-booker.herokuapp.com/booking,1261,0,1010
+1796390813597,234,DeleteBooking,201,Created,Thread Group 1-8,text,true,,755,284,10,10,https://restful-booker.herokuapp.com/booking/3055,234,0,0
+1796390813597,234,DeleteBooking,201,Created,Thread Group 1-6,text,true,,755,284,10,10,https://restful-booker.herokuapp.com/booking/3060,234,0,0
+1796390813598,233,DeleteBooking,201,Created,Thread Group 1-5,text,true,,755,284,10,10,https://restful-booker.herokuapp.com/booking/3059,233,0,0
+1796390813597,235,DeleteBooking,201,Created,Thread Group 1-7,text,true,,755,284,10,10,https://restful-booker.herokuapp.com/booking/3056,235,0,0
+1796390813597,235,DeleteBooking,201,Created,Thread Group 1-9,text,true,,755,284,10,10,https://restful-booker.herokuapp.com/booking/3058,235,0,0
+1796390813597,235,DeleteBooking,201,Created,Thread Group 1-1,text,true,,755,284,10,10,https://restful-booker.herokuapp.com/booking/3057,235,0,0
+1796390808576,5258,GetBookingIds,200,OK,Thread Group 1-4,text,true,,39679,140,10,10,https://restful-booker.herokuapp.com/booking,1851,0,1604
+1796390813603,253,CreateBooking ,200,OK,Thread Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",968,468,4,4,https://restful-booker.herokuapp.com/booking,252,0,0
+1796390808475,5384,GetBookingIds,200,OK,Thread Group 1-3,text,true,,39679,140,4,4,https://restful-booker.herokuapp.com/booking,1958,0,1705
+1796390813604,257,CreateBooking ,200,OK,Thread Group 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",949,468,4,4,https://restful-booker.herokuapp.com/booking,257,0,0
+1796390813835,269,CreateBooking ,200,OK,Thread Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",949,468,4,4,https://restful-booker.herokuapp.com/booking,269,0,0
+1796390813859,249,CreateBooking ,200,OK,Thread Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",949,468,4,4,https://restful-booker.herokuapp.com/booking,249,0,0
+1796390813862,247,GetSpecificBooking,200,OK,Thread Group 1-10,text,true,,920,171,4,4,https://restful-booker.herokuapp.com/booking/3078,247,0,0
+1796390814109,363,GetSpecificBooking,200,OK,Thread Group 1-3,text,true,,920,171,4,4,https://restful-booker.herokuapp.com/booking/3081,363,0,0
+1796390814106,366,GetSpecificBooking,200,OK,Thread Group 1-4,text,true,,920,171,4,4,https://restful-booker.herokuapp.com/booking/3080,366,0,0
+1796390814111,361,CreateToken,200,OK,Thread Group 1-10,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",778,253,4,4,https://restful-booker.herokuapp.com/auth,361,0,0
+1796390814473,402,UpdateBooking,200,OK,Thread Group 1-10,text,true,,922,527,4,4,https://restful-booker.herokuapp.com/booking/3078,402,0,0
+1796390814473,402,CreateToken,200,OK,Thread Group 1-3,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",778,253,4,4,https://restful-booker.herokuapp.com/auth,402,0,0
+1796390814473,402,CreateToken,200,OK,Thread Group 1-4,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",778,253,4,4,https://restful-booker.herokuapp.com/auth,402,0,0
+1796390813857,1019,GetSpecificBooking,200,OK,Thread Group 1-2,text,true,,939,171,4,4,https://restful-booker.herokuapp.com/booking/3079,1018,0,623
+1796390814877,237,UpdateBooking,200,OK,Thread Group 1-4,text,true,,918,527,4,4,https://restful-booker.herokuapp.com/booking/3080,237,0,0
+1796390814876,246,UpdateBooking,200,OK,Thread Group 1-3,text,true,,918,527,4,4,https://restful-booker.herokuapp.com/booking/3081,246,0,0
+1796390814876,246,GetSpecificBooking,200,OK,Thread Group 1-10,text,true,,918,171,4,4,https://restful-booker.herokuapp.com/booking/3078,246,0,0
+1796390815115,237,GetSpecificBooking,200,OK,Thread Group 1-4,text,true,,918,171,4,4,https://restful-booker.herokuapp.com/booking/3080,237,0,0
+1796390815123,242,GetSpecificBooking,200,OK,Thread Group 1-3,text,true,,918,171,4,4,https://restful-booker.herokuapp.com/booking/3081,242,0,0
+1796390815123,246,PartialUpdateBooking ,200,OK,Thread Group 1-10,text,true,,918,336,4,4,https://restful-booker.herokuapp.com/booking/3078,246,0,0
+1796390815353,243,PartialUpdateBooking ,200,OK,Thread Group 1-4,text,true,,918,336,4,4,https://restful-booker.herokuapp.com/booking/3080,243,0,0
+1796390814877,719,CreateToken,200,OK,Thread Group 1-2,text,false,"Test failed: code expected to equal /
+
+****** received  : 20[[[0]]]
+
+****** comparison: 20[[[1]]]
+
+/",774,253,4,4,https://restful-booker.herokuapp.com/auth,719,0,480
+1796390815366,244,PartialUpdateBooking ,200,OK,Thread Group 1-3,text,true,,918,336,4,4,https://restful-booker.herokuapp.com/booking/3081,244,0,0
+1796390815370,253,DeleteBooking,201,Created,Thread Group 1-10,text,true,,751,284,4,4,https://restful-booker.herokuapp.com/booking/3078,253,0,0
+1796390815598,231,UpdateBooking,200,OK,Thread Group 1-2,text,true,,918,527,3,3,https://restful-booker.herokuapp.com/booking/3079,231,0,0
+1796390815597,235,DeleteBooking,201,Created,Thread Group 1-4,text,true,,751,284,3,3,https://restful-booker.herokuapp.com/booking/3080,235,0,0
+1796390815611,243,DeleteBooking,201,Created,Thread Group 1-3,text,true,,751,284,2,2,https://restful-booker.herokuapp.com/booking/3081,243,0,0
+1796390815830,230,GetSpecificBooking,200,OK,Thread Group 1-2,text,true,,918,171,1,1,https://restful-booker.herokuapp.com/booking/3079,230,0,0
+1796390816061,233,PartialUpdateBooking ,200,OK,Thread Group 1-2,text,true,,918,336,1,1,https://restful-booker.herokuapp.com/booking/3079,233,0,0
+1796390816295,532,DeleteBooking,201,Created,Thread Group 1-2,text,true,,751,284,1,1,https://restful-booker.herokuapp.com/booking/3079,532,0,0
