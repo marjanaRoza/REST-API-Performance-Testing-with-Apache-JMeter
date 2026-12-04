@@ -78,8 +78,8 @@ This project measures how a REST API behaves under concurrent load. Each virtual
 
 - 📄 `Project_2.jmx` – JMeter test plan
 - 📈 `Project_2.jtl` – Raw test results
-- 📊 `report/index.html` – HTML dashboard report (open in a browser)
-- 🧾 `report/statistics.json` – Summary statistics
+- 📊 `index.html` – HTML dashboard report (open in a browser)
+- 🧾 `statistics.json` – Summary statistics
 
 ## ▶️ How to Run
 
